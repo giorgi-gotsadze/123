@@ -1,0 +1,30 @@
+.container {
+  text-align: center;
+}
+
+.main-image {
+  width: 500px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.thumbnail-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.thumbnail {
+  width: 80px;
+  height: auto;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.thumbnail:hover {
+  border-color: #333;
+  transform: scale(1.05);
+}
